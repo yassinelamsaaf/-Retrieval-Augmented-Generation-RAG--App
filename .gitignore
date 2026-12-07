@@ -1,0 +1,29 @@
+﻿# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Streamlit local settings and secrets
+.streamlit/secrets.toml
+
+# Generated vector database and local database files
+chroma/
+index.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
